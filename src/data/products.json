@@ -1,0 +1,252 @@
+[
+  {
+    "id": "skytrak-plus",
+    "name": "SkyTrak+ Launch Monitor",
+    "brand": "SkyTrak",
+    "category": "Launch Monitors",
+    "description": "The next generation of the world's #1 selling launch monitor. The SkyTrak+ features a dual Doppler radar system and an improved camera system for unparalleled accuracy. It provides instant feedback on every shot with professional-grade data.",
+    "specs": {
+      "Technology": "Dual Doppler Radar & Photometric Camera",
+      "Usage": "Indoor / Outdoor",
+      "Balls": "No marked balls required",
+      "Data Parameters": "Ball Speed, Club Head Speed, Smash Factor, Launch Angle, Side Spin, Back Spin, Spin Axis, Total Spin"
+    },
+    "price": 2995.00,
+    "msrp": 2995.00,
+    "image_url": "https://example.com/images/skytrak-plus.jpg",
+    "supplier": "SkyTrak / Shop Indoor Golf"
+  },
+  {
+    "id": "garmin-r10",
+    "name": "Garmin Approach R10 Launch Monitor",
+    "brand": "Garmin",
+    "category": "Launch Monitors",
+    "description": "The Approach R10 is a portable launch monitor that brings the range to you. Small and easy to move from home to the driving range, it tracks more than a dozen metrics including club head speed, ball speed, spin, launch angle and more.",
+    "specs": {
+      "Technology": "Radar-based",
+      "Battery Life": "Up to 10 hours",
+      "Usage": "Indoor / Outdoor",
+      "Integration": "Garmin Golf App, E6 Connect"
+    },
+    "price": 599.99,
+    "msrp": 599.99,
+    "image_url": "https://example.com/images/garmin-r10.jpg",
+    "supplier": "Garmin / PlayBetter"
+  },
+  {
+    "id": "foresight-gc3",
+    "name": "Foresight Sports GC3 Launch Monitor",
+    "brand": "Foresight Sports",
+    "category": "Launch Monitors",
+    "description": "Built on the same advanced camera-based tracking technology found in the GCQuad, the GC3 delivers high-performance precision in both indoor and outdoor environments. Includes FSX Play software for a complete simulation experience.",
+    "specs": {
+      "Technology": "Three-Camera Photometric",
+      "Software": "FSX Play, FSX Pro, 10 Courses",
+      "Display": "Touchscreen",
+      "Portability": "Built-in handle"
+    },
+    "price": 7499.00,
+    "msrp": 7499.00,
+    "image_url": "https://example.com/images/foresight-gc3.jpg",
+    "supplier": "Foresight Sports / Shop Indoor Golf"
+  },
+  {
+    "id": "flightscope-mevo-plus",
+    "name": "FlightScope Mevo+ (2023 Edition)",
+    "brand": "FlightScope",
+    "category": "Launch Monitors",
+    "description": "The Mevo+ is a launch monitor and simulator that uses patented FlightScope Fusion Tracking technology to provide golfers with accurate data on every shot, indoors and outdoors.",
+    "specs": {
+      "Technology": "3D Doppler Tracking + Image Processing",
+      "Data Parameters": "16 Parameters",
+      "Battery Life": "Up to 3 hours",
+      "Included": "10 E6 Connect Courses"
+    },
+    "price": 2199.00,
+    "msrp": 2199.00,
+    "image_url": "https://example.com/images/mevo-plus.jpg",
+    "supplier": "FlightScope / PlayBetter"
+  },
+  {
+    "id": "sig10-enclosure",
+    "name": "SIG10 Golf Simulator Enclosure",
+    "brand": "The Indoor Golf Shop",
+    "category": "Enclosures",
+    "description": "The SIG10 is a handcrafted, heavy-duty golf simulator enclosure designed to provide a premium indoor golf experience. It features a high-quality impact screen and a durable frame that is easy to assemble.",
+    "specs": {
+      "Dimensions": "10'1\"W x 8'4\"H x 5'D",
+      "Screen": "SIGPRO Premium Impact Screen",
+      "Frame": "1-inch EMT with push-button connectors",
+      "Assembly": "Approximately 1 hour"
+    },
+    "price": 2999.00,
+    "msrp": 3299.00,
+    "image_url": "https://example.com/images/sig10-enclosure.jpg",
+    "supplier": "The Indoor Golf Shop"
+  },
+  {
+    "id": "benq-lk936st",
+    "name": "BenQ LK936ST 4K Laser Golf Simulator Projector",
+    "brand": "BenQ",
+    "category": "Projectors",
+    "description": "Specifically designed for golf simulators, the LK936ST offers 4K UHD resolution, 5100 lumens of brightness, and a short-throw lens to provide the most immersive experience possible.",
+    "specs": {
+      "Resolution": "4K UHD (3840 x 2160)",
+      "Brightness": "5100 Lumens",
+      "Throw Ratio": "0.81 - 0.89 (Short Throw)",
+      "Light Source": "Laser (20,000 hour life)"
+    },
+    "price": 4899.00,
+    "msrp": 4899.00,
+    "image_url": "https://example.com/images/benq-lk936st.jpg",
+    "supplier": "BenQ / Shop Indoor Golf"
+  },
+  {
+    "id": "optoma-gt1080hdr",
+    "name": "Optoma GT1080HDR Short Throw Projector",
+    "brand": "Optoma",
+    "category": "Projectors",
+    "description": "An excellent entry-level projector for golf simulators, the GT1080HDR offers 1080p resolution and high brightness with a short throw ratio, making it ideal for smaller spaces.",
+    "specs": {
+      "Resolution": "1080p Full HD",
+      "Brightness": "3800 Lumens",
+      "Throw Ratio": "0.5:1",
+      "Input Lag": "8.4ms"
+    },
+    "price": 799.00,
+    "msrp": 999.00,
+    "image_url": "https://example.com/images/optoma-gt1080hdr.jpg",
+    "supplier": "Optoma / Amazon"
+  },
+  {
+    "id": "sigpro-softy-mat",
+    "name": "SIGPRO Softy Golf Hitting Mat",
+    "brand": "The Indoor Golf Shop",
+    "category": "Mats",
+    "description": "The SIGPRO Softy is widely considered the most realistic hitting mat on the market. It features a unique hitting strip that reduces the jar of impact on your joints.",
+    "specs": {
+      "Size": "4' x 7'",
+      "Hitting Strip": "Replaceable Softy Strip",
+      "Thickness": "2.5 inches",
+      "Material": "Commercial-grade nylon turf"
+    },
+    "price": 499.00,
+    "msrp": 599.00,
+    "image_url": "https://example.com/images/sigpro-softy.jpg",
+    "supplier": "The Indoor Golf Shop"
+  },
+  {
+    "id": "titleist-tsr3-driver",
+    "name": "Titleist TSR3 Driver",
+    "brand": "Titleist",
+    "category": "Clubs",
+    "description": "If you are a player with a consistent impact location, then Titleist TSR3 is your ticket to maximum driving performance. Features a new Speed Ring VFT Face and refined shaping.",
+    "specs": {
+      "Loft Options": "8.0, 9.0, 10.0, 11.0",
+      "Adjustability": "SureFit Hosel & Track Weight",
+      "Stock Shafts": "Project X HZRDUS Red CB, Tensei AV Blue, etc."
+    },
+    "price": 599.00,
+    "msrp": 599.00,
+    "image_url": "https://example.com/images/titleist-tsr3.jpg",
+    "supplier": "Titleist / Worldwide Golf"
+  },
+  {
+    "id": "taylormade-stealth-2-plus",
+    "name": "TaylorMade Stealth 2 Plus Driver",
+    "brand": "TaylorMade",
+    "category": "Clubs",
+    "description": "The Stealth 2 Plus Driver features a 60X Carbon Twist Face and a sliding weight track for personalized performance. Fargiveness meets speed.",
+    "specs": {
+      "Face": "60X Carbon Twist Face",
+      "Weighting": "15g Sliding Weight Track",
+      "Forgiveness": "Carbon Reinforcement Ring"
+    },
+    "price": 629.99,
+    "msrp": 629.99,
+    "image_url": "https://example.com/images/stealth-2-plus.jpg",
+    "supplier": "TaylorMade / Worldwide Golf"
+  },
+  {
+    "id": "ping-g430-max-irons",
+    "name": "Ping G430 Max Irons",
+    "brand": "Ping",
+    "category": "Clubs",
+    "description": "The PING G430 Max irons produce distance gains of approximately 7-10 yards and improved accuracy throughout the set. They're PING's longest iron ever.",
+    "specs": {
+      "Set Makeup": "4-PW, UW, SW, LW",
+      "Technology": "PurFlex Cavity Badge",
+      "Forgiveness": "High MOI Design"
+    },
+    "price": 1199.99,
+    "msrp": 1299.99,
+    "image_url": "https://example.com/images/ping-g430-irons.jpg",
+    "supplier": "Ping / Worldwide Golf"
+  },
+  {
+    "id": "scotty-cameron-phantom-x",
+    "name": "Scotty Cameron Phantom X 5.5 Putter",
+    "brand": "Scotty Cameron",
+    "category": "Clubs",
+    "description": "Inspired by Justin Thomas' prototype, the Phantom X 5.5 features a small slant neck and a solid milled stainless steel face for the ultimate feel and performance.",
+    "specs": {
+      "Length": "33, 34, 35 inches",
+      "Neck": "Small Slant",
+      "Face": "Milled Stainless Steel"
+    },
+    "price": 449.00,
+    "msrp": 449.00,
+    "image_url": "https://example.com/images/scotty-phantom-x.jpg",
+    "supplier": "Titleist / Worldwide Golf"
+  },
+  {
+    "id": "bushnell-v6-shift",
+    "name": "Bushnell Tour V6 Shift Rangefinder",
+    "brand": "Bushnell",
+    "category": "Accessories",
+    "description": "The Tour V6 Shift is the most accurate, consistent and longest-ranging Tour series laser Bushnell Golf has ever released. Features improved slope technology.",
+    "specs": {
+      "Range": "5-1,300 yards",
+      "Accuracy": "+/- 1 yard",
+      "Magnification": "6x",
+      "Special": "Slope-Switch Technology"
+    },
+    "price": 449.99,
+    "msrp": 449.99,
+    "image_url": "https://example.com/images/bushnell-v6.jpg",
+    "supplier": "Bushnell / Amazon"
+  },
+  {
+    "id": "carls-premium-screen",
+    "name": "Carl's Place Premium Impact Screen",
+    "brand": "Carl's Place",
+    "category": "Components",
+    "description": "The best impact screen on the market for home use. Three layers of heavy-duty, tight-knit polyester that can withstand the fastest ball speeds.",
+    "specs": {
+      "Material": "Three-layer heavy-duty polyester",
+      "Texture": "Smooth for crisp image",
+      "Noise": "Quiet impact"
+    },
+    "price": 450.00,
+    "msrp": 450.00,
+    "image_url": "https://example.com/images/carls-premium-screen.jpg",
+    "supplier": "Carl's Place"
+  },
+  {
+    "id": "uneekor-eye-xo",
+    "name": "Uneekor EYE XO Launch Monitor",
+    "brand": "Uneekor",
+    "category": "Launch Monitors",
+    "description": "The EYE XO is an overhead launch monitor that uses dual high-speed cameras to capture every detail of your club and ball data. No marked balls required.",
+    "specs": {
+      "Technology": "Dual High-Speed Cameras",
+      "Mounting": "Overhead",
+      "Software": "View, Refine, Refine+",
+      "Data": "Club Path, Face Angle, Impact Point, etc."
+    },
+    "price": 10000.00,
+    "msrp": 10000.00,
+    "image_url": "https://example.com/images/uneekor-eye-xo.jpg",
+    "supplier": "Uneekor / Shop Indoor Golf"
+  }
+]

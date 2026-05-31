@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="goldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8A457;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4B96A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Shield shape -->
+  <path d="M100 10 L180 50 L180 110 Q180 150 100 190 Q20 150 20 110 L20 50 Z" fill="url(#goldBg)" opacity="0.95"/>
+  <path d="M100 18 L168 53 L168 108 Q168 144 100 180 Q32 144 32 108 L32 53 Z" fill="#1B3D2B"/>
+  <!-- Star -->
+  <polygon points="100,40 110,65 137,65 115,80 123,107 100,90 77,107 85,80 63,65 90,65" fill="url(#goldBg)"/>
+  <text x="100" y="140" font-family="'Montserrat', sans-serif" font-size="13" font-weight="700" fill="url(#goldBg)" text-anchor="middle" letter-spacing="2">PREMIUM</text>
+  <text x="100" y="158" font-family="'Montserrat', sans-serif" font-size="11" font-weight="400" fill="#AAAAAA" text-anchor="middle" letter-spacing="2">QUALITY</text>
+</svg>

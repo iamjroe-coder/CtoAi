@@ -1,0 +1,59 @@
+[
+  {
+    "id": "entry-simulator-bundle",
+    "name": "Entry Golf Simulator Bundle",
+    "description": "Start your home practice journey with our most affordable and portable simulator setup. Perfect for garages or small rooms.",
+    "items": [
+      "garmin-r10",
+      "optoma-gt1080hdr",
+      "sigpro-softy-mat",
+      "carls-premium-screen"
+    ],
+    "total_price": 2348.99,
+    "msrp": 2548.99,
+    "features": [
+      "Portable and easy to set up",
+      "Over 40,000 virtual courses via Garmin Golf",
+      "Short throw projector for small spaces",
+      "Premium turf feel"
+    ]
+  },
+  {
+    "id": "premium-simulator-bundle",
+    "name": "Premium Golf Simulator Bundle",
+    "description": "Our most popular package. Combining the accuracy of the SkyTrak+ with the handcrafted SIG10 enclosure for a true pro-shop experience at home.",
+    "items": [
+      "skytrak-plus",
+      "sig10-enclosure",
+      "sigpro-softy-mat",
+      "optoma-gt1080hdr"
+    ],
+    "total_price": 6793.00,
+    "msrp": 7297.00,
+    "features": [
+      "Photometric and Radar tracking for extreme accuracy",
+      "Full enclosure for safety and immersion",
+      "Game improvement software included",
+      "SIGPRO Softy mat for joint protection"
+    ]
+  },
+  {
+    "id": "pro-simulator-bundle",
+    "name": "Pro 4K Golf Simulator Bundle",
+    "description": "The ultimate home simulator setup. Featuring 4K resolution and the industry-standard Foresight GC3 launch monitor.",
+    "items": [
+      "foresight-gc3",
+      "sig10-enclosure",
+      "benq-lk936st",
+      "sigpro-softy-mat"
+    ],
+    "total_price": 15896.00,
+    "msrp": 16296.00,
+    "features": [
+      "Sub-millimeter accuracy with GC3 camera system",
+      "Stunning 4K UHD visuals",
+      "FSX Play software with world-class courses",
+      "Premium handcrafted enclosure"
+    ]
+  }
+]
