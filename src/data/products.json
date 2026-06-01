@@ -11,8 +11,8 @@
       "Balls": "No marked balls required",
       "Data Parameters": "Ball Speed, Club Head Speed, Smash Factor, Launch Angle, Side Spin, Back Spin, Spin Axis, Total Spin"
     },
-    "price": 2995.00,
-    "msrp": 2995.00,
+    "price": 2995.0,
+    "msrp": 2995.0,
     "image_url": "/assets/products/skytrak-plus.jpg",
     "supplier": "SkyTrak / Shop Indoor Golf"
   },
@@ -45,8 +45,8 @@
       "Display": "Touchscreen",
       "Portability": "Built-in handle"
     },
-    "price": 7499.00,
-    "msrp": 7499.00,
+    "price": 7499.0,
+    "msrp": 7499.0,
     "image_url": "/assets/products/foresight-gc3.jpg",
     "supplier": "Foresight Sports / Shop Indoor Golf"
   },
@@ -62,8 +62,8 @@
       "Battery Life": "Up to 3 hours",
       "Included": "10 E6 Connect Courses"
     },
-    "price": 2199.00,
-    "msrp": 2199.00,
+    "price": 2199.0,
+    "msrp": 2199.0,
     "image_url": "/assets/products/flightscope-mevo-plus.jpg",
     "supplier": "FlightScope / PlayBetter"
   },
@@ -79,8 +79,8 @@
       "Frame": "1-inch EMT with push-button connectors",
       "Assembly": "Approximately 1 hour"
     },
-    "price": 2999.00,
-    "msrp": 3299.00,
+    "price": 2999.0,
+    "msrp": 3299.0,
     "image_url": "/assets/products/sig10-enclosure.jpg",
     "supplier": "The Indoor Golf Shop"
   },
@@ -96,8 +96,8 @@
       "Throw Ratio": "0.81 - 0.89 (Short Throw)",
       "Light Source": "Laser (20,000 hour life)"
     },
-    "price": 4899.00,
-    "msrp": 4899.00,
+    "price": 4899.0,
+    "msrp": 4899.0,
     "image_url": "/assets/products/benq-lk936st.jpg",
     "supplier": "BenQ / Shop Indoor Golf"
   },
@@ -113,8 +113,8 @@
       "Throw Ratio": "0.5:1",
       "Input Lag": "8.4ms"
     },
-    "price": 799.00,
-    "msrp": 999.00,
+    "price": 799.0,
+    "msrp": 999.0,
     "image_url": "/assets/products/optoma-gt1080hdr.jpg",
     "supplier": "Optoma / Amazon"
   },
@@ -130,8 +130,8 @@
       "Thickness": "2.5 inches",
       "Material": "Commercial-grade nylon turf"
     },
-    "price": 499.00,
-    "msrp": 599.00,
+    "price": 499.0,
+    "msrp": 599.0,
     "image_url": "/assets/products/sigpro-softy-mat.jpg",
     "supplier": "The Indoor Golf Shop"
   },
@@ -146,8 +146,8 @@
       "Adjustability": "SureFit Hosel & Track Weight",
       "Stock Shafts": "Project X HZRDUS Red CB, Tensei AV Blue, etc."
     },
-    "price": 599.00,
-    "msrp": 599.00,
+    "price": 599.0,
+    "msrp": 599.0,
     "image_url": "/assets/products/titleist-tsr3-driver.jpg",
     "supplier": "Titleist / Worldwide Golf"
   },
@@ -194,8 +194,8 @@
       "Neck": "Small Slant",
       "Face": "Milled Stainless Steel"
     },
-    "price": 449.00,
-    "msrp": 449.00,
+    "price": 449.0,
+    "msrp": 449.0,
     "image_url": "/assets/products/scotty-cameron-phantom-x.jpg",
     "supplier": "Titleist / Worldwide Golf"
   },
@@ -227,8 +227,8 @@
       "Texture": "Smooth for crisp image",
       "Noise": "Quiet impact"
     },
-    "price": 450.00,
-    "msrp": 450.00,
+    "price": 450.0,
+    "msrp": 450.0,
     "image_url": "/assets/products/carls-premium-screen.jpg",
     "supplier": "Carl's Place"
   },
@@ -244,8 +244,8 @@
       "Software": "View, Refine, Refine+",
       "Data": "Club Path, Face Angle, Impact Point, etc."
     },
-    "price": 10000.00,
-    "msrp": 10000.00,
+    "price": 10000.0,
+    "msrp": 10000.0,
     "image_url": "/assets/products/uneekor-eye-xo.jpg",
     "supplier": "Uneekor / Shop Indoor Golf"
   }
