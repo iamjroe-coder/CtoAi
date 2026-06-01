@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="fairwayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1B3D2B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2A5A3B;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8A457;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4B96A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="92" fill="none" stroke="url(#fairwayGrad)" stroke-width="2.5"/>
+
+  <!-- Inner ring (gold) -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="url(#goldGrad)" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Golf ball -->
+  <circle cx="100" cy="108" r="22" fill="white" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <!-- Dimples -->
+  <circle cx="93" cy="102" r="2.5" fill="#E8E8E8" opacity="0.5"/>
+  <circle cx="107" cy="102" r="2.5" fill="#E8E8E8" opacity="0.5"/>
+  <circle cx="100" cy="108" r="2.5" fill="#E8E8E8" opacity="0.5"/>
+  <circle cx="93" cy="114" r="2.5" fill="#E8E8E8" opacity="0.5"/>
+  <circle cx="107" cy="114" r="2.5" fill="#E8E8E8" opacity="0.5"/>
+
+  <!-- Fairway sweep -->
+  <path d="M60 136 Q100 122 140 136" stroke="url(#fairwayGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Flag -->
+  <line x1="100" y1="86" x2="100" y2="55" stroke="#2A5A3B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M100 55 L118 62 L100 69" fill="url(#fairwayGrad)"/>
+
+  <!-- "FE" text -->
+  <text x="100" y="175" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1B3D2B" letter-spacing="4" text-anchor="middle">FE</text>
+</svg>

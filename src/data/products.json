@@ -13,7 +13,7 @@
     },
     "price": 2995.00,
     "msrp": 2995.00,
-    "image_url": "https://example.com/images/skytrak-plus.jpg",
+    "image_url": "/assets/products/skytrak-plus.jpg",
     "supplier": "SkyTrak / Shop Indoor Golf"
   },
   {
@@ -30,7 +30,7 @@
     },
     "price": 599.99,
     "msrp": 599.99,
-    "image_url": "https://example.com/images/garmin-r10.jpg",
+    "image_url": "/assets/products/garmin-r10.jpg",
     "supplier": "Garmin / PlayBetter"
   },
   {
@@ -47,7 +47,7 @@
     },
     "price": 7499.00,
     "msrp": 7499.00,
-    "image_url": "https://example.com/images/foresight-gc3.jpg",
+    "image_url": "/assets/products/foresight-gc3.jpg",
     "supplier": "Foresight Sports / Shop Indoor Golf"
   },
   {
@@ -64,7 +64,7 @@
     },
     "price": 2199.00,
     "msrp": 2199.00,
-    "image_url": "https://example.com/images/mevo-plus.jpg",
+    "image_url": "/assets/products/flightscope-mevo-plus.jpg",
     "supplier": "FlightScope / PlayBetter"
   },
   {
@@ -81,7 +81,7 @@
     },
     "price": 2999.00,
     "msrp": 3299.00,
-    "image_url": "https://example.com/images/sig10-enclosure.jpg",
+    "image_url": "/assets/products/sig10-enclosure.jpg",
     "supplier": "The Indoor Golf Shop"
   },
   {
@@ -98,7 +98,7 @@
     },
     "price": 4899.00,
     "msrp": 4899.00,
-    "image_url": "https://example.com/images/benq-lk936st.jpg",
+    "image_url": "/assets/products/benq-lk936st.jpg",
     "supplier": "BenQ / Shop Indoor Golf"
   },
   {
@@ -115,7 +115,7 @@
     },
     "price": 799.00,
     "msrp": 999.00,
-    "image_url": "https://example.com/images/optoma-gt1080hdr.jpg",
+    "image_url": "/assets/products/optoma-gt1080hdr.jpg",
     "supplier": "Optoma / Amazon"
   },
   {
@@ -132,7 +132,7 @@
     },
     "price": 499.00,
     "msrp": 599.00,
-    "image_url": "https://example.com/images/sigpro-softy.jpg",
+    "image_url": "/assets/products/sigpro-softy-mat.jpg",
     "supplier": "The Indoor Golf Shop"
   },
   {
@@ -148,7 +148,7 @@
     },
     "price": 599.00,
     "msrp": 599.00,
-    "image_url": "https://example.com/images/titleist-tsr3.jpg",
+    "image_url": "/assets/products/titleist-tsr3-driver.jpg",
     "supplier": "Titleist / Worldwide Golf"
   },
   {
@@ -164,7 +164,7 @@
     },
     "price": 629.99,
     "msrp": 629.99,
-    "image_url": "https://example.com/images/stealth-2-plus.jpg",
+    "image_url": "/assets/products/taylormade-stealth-2-plus.jpg",
     "supplier": "TaylorMade / Worldwide Golf"
   },
   {
@@ -180,7 +180,7 @@
     },
     "price": 1199.99,
     "msrp": 1299.99,
-    "image_url": "https://example.com/images/ping-g430-irons.jpg",
+    "image_url": "/assets/products/ping-g430-max-irons.jpg",
     "supplier": "Ping / Worldwide Golf"
   },
   {
@@ -196,7 +196,7 @@
     },
     "price": 449.00,
     "msrp": 449.00,
-    "image_url": "https://example.com/images/scotty-phantom-x.jpg",
+    "image_url": "/assets/products/scotty-cameron-phantom-x.jpg",
     "supplier": "Titleist / Worldwide Golf"
   },
   {
@@ -213,7 +213,7 @@
     },
     "price": 449.99,
     "msrp": 449.99,
-    "image_url": "https://example.com/images/bushnell-v6.jpg",
+    "image_url": "/assets/products/bushnell-v6-shift.jpg",
     "supplier": "Bushnell / Amazon"
   },
   {
@@ -229,7 +229,7 @@
     },
     "price": 450.00,
     "msrp": 450.00,
-    "image_url": "https://example.com/images/carls-premium-screen.jpg",
+    "image_url": "/assets/products/carls-premium-screen.jpg",
     "supplier": "Carl's Place"
   },
   {
@@ -246,7 +246,7 @@
     },
     "price": 10000.00,
     "msrp": 10000.00,
-    "image_url": "https://example.com/images/uneekor-eye-xo.jpg",
+    "image_url": "/assets/products/uneekor-eye-xo.jpg",
     "supplier": "Uneekor / Shop Indoor Golf"
   }
 ]
